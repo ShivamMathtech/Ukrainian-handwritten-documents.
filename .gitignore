@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+data/raw/*
+data/processed/*
+data/submissions/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/submissions/.gitkeep
+models/
+outputs/
+*.onnx
+*.pt
+*.pth

@@ -1,0 +1,32 @@
+project:
+  name: rukopys-ocr
+  seed: 42
+
+data:
+  image_extensions: [".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp"]
+  default_language: "uk"
+
+preprocessing:
+  max_side: 1800
+  denoise: true
+  binarize: false
+  deskew: false
+
+detection:
+  backend: "contour"
+  min_region_area: 600
+  merge_nearby_regions: true
+  default_region_type: "handwritten_text"
+
+recognition:
+  backend: "placeholder"
+  language: "uk"
+  batch_size: 4
+
+correction:
+  enabled: true
+  normalize_whitespace: true
+
+submission:
+  id_column: "id"
+  prediction_column: "prediction"

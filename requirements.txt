@@ -1,0 +1,17 @@
+numpy>=1.26
+pandas>=2.2
+Pillow>=10.0
+opencv-python>=4.9
+PyYAML>=6.0
+python-Levenshtein>=0.25
+streamlit>=1.36
+pytest>=8.0
+tqdm>=4.66
+
+# Optional production upgrades:
+# torch
+# torchvision
+# transformers
+# ultralytics
+# paddleocr
+# pytesseract

@@ -1,0 +1,14 @@
+[project]
+name = "rukopys-ocr"
+version = "0.1.0"
+description = "End-to-end Ukrainian handwritten document OCR/HTR pipeline"
+requires-python = ">=3.10"
+authors = [{ name = "Shivam Singh" }]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
